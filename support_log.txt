@@ -1,0 +1,101 @@
+The formatted support audit log has been successfully compiled and saved. Here is the complete content of the log:
+
+```
+# Support Audit Log
+
+## Original Query
+**Query**: Give Details About M.B.B.S Course
+
+## Assistant's Direct Response (Task 1)
+The Bachelor of Medicine, Bachelor of Surgery (M.B.B.S) is an undergraduate degree awarded to students who complete their studies in medicine and surgery. The course is designed to train students in the fundamental aspects of medical sciences, clinical practice, and healthcare delivery. Here are the key details about the M.B.B.S course:
+
+1. **Duration**: The M.B.B.S course typically lasts for five to six years, depending on the country and institution. This duration includes classroom education, practical training, and clinical rotations.
+
+2. **Curriculum**: 
+   - **Basic Medical Sciences**: The first part of the curriculum usually includes subjects like Anatomy, Physiology, Biochemistry, and Pharmacology.
+   - **Clinical Training**: Following the initial years, students engage in clinical training, which involves rotation through various specialties such as Internal Medicine, Surgery, Pediatrics, Psychiatry, and Obstetrics & Gynecology.
+   - **Electives and Specializations**: Some programs allow students to choose elective subjects in later years or focus on specific areas of interest.
+
+3. **Assessment**: Evaluation methods generally include written examinations, practical tests, clinical assessments, and continuous assessment throughout clinical rotations.
+
+4. **Admission Requirements**: Entry requirements vary by country and institution but typically include:
+   - A high school diploma or equivalent with a strong background in sciences.
+   - Admission tests (e.g., MCAT, UKCAT) may be required in some regions.
+   - Interviews and other assessments may also be part of the selection process.
+
+5. **Licensing and Residency**: After graduation, M.B.B.S graduates must obtain a license to practice medicine. This often involves passing a licensing examination. Following this, graduates may choose to enter a residency program for further specialization.
+
+6. **Career Prospects**: Graduates can pursue various roles in healthcare, including:
+   - General Practice
+   - Specialty training (e.g., Cardiology, Surgery, Pediatrics)
+   - Research and academia
+   - Public health and administrative roles in healthcare settings.
+
+7. **Global Recognition**: The M.B.B.S qualification is recognized in many countries, but prospective doctors should verify the accreditation of their degree in the country they wish to practice.
+
+8. **Skills Developed**: Throughout the course, students develop crucial skills such as patient care, critical thinking, communication, teamwork, and ethical decision-making.
+
+Overall, the M.B.B.S course is rigorous and demanding but prepares students to become competent physicians capable of addressing the complex healthcare needs of the community.
+
+## Researcher's Findings (Task 2)
+### M.B.B.S Course Details (2023)
+The Bachelor of Medicine, Bachelor of Surgery (M.B.B.S) is a reputable undergraduate degree awarded to students who complete their studies in medicine and surgery. This comprehensive program is structured to equip future physicians with the necessary knowledge, skills, and experience to provide quality healthcare.
+
+#### Key Aspects of M.B.B.S Course:
+
+1. **Duration**: 
+   - The course typically spans **5 to 6 years**, varying by country and institution. This period includes theoretical education, hands-on practical training, and clinical attachments.
+
+2. **Curriculum Overview**:
+   - **Basic Medical Sciences**: Initial years emphasize subjects such as Anatomy, Physiology, Biochemistry, and Pharmacology. 
+   - **Clinical Training**: Progressing through the program, students participate in clinical rotations across various specialties, including:
+     - Internal Medicine
+     - Surgery
+     - Pediatrics
+     - Psychiatry
+     - Obstetrics & Gynecology
+   - **Electives and Specializations**: Later years may include elective courses allowing students to delve deeper into specific areas of interest.
+
+3. **Assessment Methods**:
+   - Various evaluation techniques are utilized, including:
+     - Written examinations
+     - Practical assessments
+     - Clinical evaluations
+     - Continuous assessments during clinical rotations
+
+4. **Admission Requirements**:
+   - Varies by country and institution but generally includes:
+     - A high school diploma or equivalent with a strong emphasis on science subjects.
+     - Potential requirement for admission tests (e.g., MCAT, UKCAT).
+     - Interviews and other assessments may form part of the selection criteria.
+
+5. **Licensing and Residency**:
+   - Upon graduation, M.B.B.S holders must secure a license to practice, typically through passing a designated licensing examination.
+   - Graduates may opt for residency programs to specialize in areas of interest (e.g., cardiology, surgery).
+
+6. **Career Opportunities**:
+   - M.B.B.S graduates can pursue diverse career paths within the medical field, including:
+     - General practice
+     - Specialized medical fields
+     - Research and academic roles
+     - Public health policies
+     - Administrative positions in healthcare institutions
+
+7. **Global Recognition**:
+   - The M.B.B.S degree is recognized globally; however, those wishing to practice internationally should confirm that their qualifications are accredited in the respective country.
+
+8. **Skills Development**:
+   - Throughout the course, aspiring doctors hone essential skills such as:
+     - Patient care and empathy
+     - Critical thinking and analytical abilities
+     - Effective communication
+     - Teamwork and collaboration
+     - Ethical decision-making
+
+#### Conclusion
+
+The M.B.B.S program is intensive and highly demanding, designed to prepare students for the critical responsibilities of a physician. Equipped with both medical knowledge and clinical experience, graduates are well-prepared to address the diverse healthcare needs within communities effectively. 
+For further details on specific institutions or updates regarding the M.B.B.S course, prospective students are encouraged to research accredited universities offering the program and review their official websites for the latest information.
+```
+
+You can access the log in the file `support_log.txt`.
